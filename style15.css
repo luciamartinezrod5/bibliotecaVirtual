@@ -1,0 +1,25 @@
+.mensaje {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 5px 0;
+    min-width: 50px; /* Mínimo tamaño permitido */
+    max-width: 250px; /* Máximo tamaño permitido */
+    word-wrap: break-word;
+}
+
+/* Estilos para mensajes del usuario actual (a la derecha) */
+.mensaje-propio {
+    background-color: #e6f7ff;
+    text-align: left;
+    align-self: flex-end; /* Alinea el contenedor del mensaje a la derecha */
+    margin-left: auto; /* Mueve el mensaje propio a la derecha */
+
+}
+
+/* Estilos para mensajes de otros remitentes (a la izquierda) */
+.mensaje-otro {
+    background-color: #f2f2f2;
+    text-align: left;
+    margin-right: auto; /* Mueve el mensaje de otros remitentes a la izquierda */
+ 
+}

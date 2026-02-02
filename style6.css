@@ -1,0 +1,12 @@
+/* Estilo para el contenedor de los gráficos */
+.chart-container {
+  width: 400px; /* Ancho deseado */
+  height: 300px; /* Alto deseado */
+  margin: 20px; /* Margen para separar los gráficos */
+}
+
+/* Estilo para los gráficos */
+canvas {
+  max-width: 100%;
+  max-height: 100%;
+}
